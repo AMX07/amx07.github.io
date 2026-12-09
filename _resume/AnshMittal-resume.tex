@@ -83,11 +83,6 @@
     \resumeItem{Built a Transformer (RoPE, RMSNorm, SwiGLU, AdamW) from scratch; 1.3308 TinyStories loss (target 1.45).}
     \resumeItem{Ran 27 W\&B sweeps and ablations; at matched budgets, post-norm and NoPE reached 1.3771 and 1.4183 loss.}
   \resumeItemListEnd
-  \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/inkling-kernel-autoloop}{Kernel Autoloop}} $|$ \emph{Triton, vLLM}}{}
-  \resumeItemListStart
-    \resumeItem{Built an agent-assisted profile-benchmark-accept loop for Inkling inference with byte-exact correctness gates.}
-    \resumeItem{Fused relative-bias conversion into one Triton kernel (37 $\rightarrow$ 1 launches), cutting 4,096-token prefill latency 22.1\% on 2$\times$ B300; not adopted after a decode-regression gate failed.}
-  \resumeItemListEnd
   \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/post-training-exp}{Post-training Experiments}} $|$ \emph{PyTorch, vLLM, Modal}}{}
   \resumeItemListStart
     \resumeItem{Built a distributed RL fine-tuning pipeline for a 1B-parameter language model, implementing GRPO, Dr.~GRPO, and off-policy variants with parallel training across up to 8 NVIDIA B200 GPUs.}
