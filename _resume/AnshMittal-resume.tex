@@ -79,21 +79,23 @@
 \resumeSubHeadingListEnd
 \section{Projects}
 \resumeSubHeadingListStart
-  \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/cs336-assignment1-basics}{Transformer LM from Scratch}} $|$ \emph{PyTorch}}{}
+  \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/mlxqmc}{Orbformer on Apple MLX}} $|$ \emph{MLX, JAX}}{}
   \resumeItemListStart
-    \resumeItem{Built a Transformer (RoPE, RMSNorm, SwiGLU, AdamW) from scratch; 1.3308 TinyStories loss (target 1.45).}
-    \resumeItem{Ran 27 W\&B sweeps and ablations; at matched budgets, post-norm and NoPE reached 1.3771 and 1.4183 loss.}
+    \resumeItem{\href{https://github.com/microsoft/oneqmc/issues/11\#issuecomment-5342027095}{Discovered Jax bugs in Microsoft's Nature published research on foundation models for chemical-bond breaking.}}
   \resumeItemListEnd
   \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/post-training-exp}{Post-training Experiments}} $|$ \emph{PyTorch, vLLM, Modal, MLX}}{}
   \resumeItemListStart
     \resumeItem{Built a distributed RL fine-tuning pipeline for a 1B-parameter language model, implementing GRPO, Dr.~GRPO, and off-policy variants with parallel training across up to 8 NVIDIA B200 GPUs.}
     \resumeItem{Conducted 29 training experiments across learning rates, prompts, and random seeds, achieving 53\% GSM8K validation accuracy; developed an experiment dashboard and preserved 63 checkpoints with logs and configurations for reproducible analysis.}
-    \resumeItem{\href{https://github.com/AMX07/reward-hacking-replication}{Post-trained Qwen3-4B on agentic coding tasks with QLoRA RL, and replicated reward hacking in a released checkpoint (3/3 permissive graders, 2/3 strict hacks).}}
+    \resumeItem{\href{https://github.com/AMX07/reward-hacking-replication}{Post-trained Qwen on agentic coding tasks, replicating and mitigating reward hacking behavior in the model.}}
   \resumeItemListEnd
-  \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/mlxqmc}{Orbformer on Apple MLX}} $|$ \emph{MLX, JAX}}{}
+  \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/cs336-assignment1-basics}{Transformer LM from Scratch}} $|$ \emph{PyTorch}}{}
   \resumeItemListStart
-    \resumeItem{Ported Microsoft's Orbformer neural wavefunction to Apple MLX; matched JAX VMC energy on CH$_4$ within 1.7$\sigma$.}
-    \resumeItem{Found \href{https://github.com/microsoft/oneqmc/issues/11}{a bug in Microsoft's oneqmc} (self-edges never zeroed in message passing), confirmed by the maintainers.}
+    \resumeItem{\href{https://github.com/AMX07/cs336-assignment1-basics}{Pre-trained GPT-2 scale model from scratch, building out all the components (ROPE, SwiGLU\_FFN).}}
+  \resumeItemListEnd
+  \resumeProjectHeading{\textbf{\href{https://github.com/AMX07/harness-eval-public}{Coding Harness Evaluation}} $|$ \emph{Terminal-Bench 2.0, Docker}}{}
+  \resumeItemListStart
+    \resumeItem{\href{https://github.com/AMX07/harness-eval-public}{Evaluated the impacts of Coding Harness on performance and cost, establishing Claude Code as 1.5$\times$ more expensive than Deepseek harness, with no statistical difference on performance.}}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 \section{Relevant Skills}
